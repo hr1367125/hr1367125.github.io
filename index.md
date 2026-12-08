@@ -2,13 +2,13 @@
 
 ## Projects
 
-- Project 1: Description
+- vex-vr: with the vex vr we learned to code a robot around the track and make it come back to its starting point
 
-- Project 2: Description
+- robo-rally: The robo-rally was based on building the robot we had to build it from the ground up and then we had to race against our peers to see who was faster
 
 ## About Me
 
-Click here to learn more → [About Me](about.md)
+Click here to learn more → [About Me](vex-vr.md)
 
 ## Notebook
 
