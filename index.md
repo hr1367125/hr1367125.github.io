@@ -2,9 +2,9 @@
 
 ## Projects
 
-- vex-vr: with the vex vr we learned to code a robot around the track and make it come back to its starting point
+- [vex-vr](vex-vr.md): with the vex vr we learned to code a robot around the track and make it come back to its starting point
 
-- robo-rally: The robo-rally was based on building the robot we had to build it from the ground up and then we had to race against our peers to see who was faster
+- [robo-rally](robo-rally.md): The robo-rally was based on building the robot we had to build it from the ground up and then we had to race against our peers to see who was faster
 
 ## About Me
 
